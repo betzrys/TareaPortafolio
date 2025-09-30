@@ -1,0 +1,285 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+	}
+	html{
+		font-size: 16px;
+		scroll-behavior: smooth;
+
+	}
+	body{
+		font-size: 0px;
+		font-family: serif;
+	}
+	header{
+		background: url(../img/imgn1.jpg) no-repeat;
+		background-size: cover;
+		height: 100vh;
+		flex-direction: column  ;
+	}
+	#logo{
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items:center ;
+		height: 87vh;
+	}
+	header h1{
+		margin-top:100px ;
+		font-size: 5rem;
+		color: rgb(204, 88, 46);
+		
+	}
+	header span{
+		font-size: 1.4rem;
+		color: rgb(212, 133, 96);
+		text-shadow: 0 0 5px black;
+	}
+	a{
+		text-decoration: none;
+		color: gray;
+	}
+	nav{
+		background-color:rgba(0, 0, 0, 0.7) ;
+		height: 13vh;
+		display: flex;
+	}
+	nav a{
+		width: 33.33333333333%;
+		font-size: 1.1rem;
+		font-weight: 600;
+		border: 0.5px solid gray;
+		text-align: center;
+		line-height: 100px;
+		color: white;
+		letter-spacing: 1pt;
+
+	}
+	nav a:hover{
+		color: rgb(204, 88, 46);
+	}
+	.content{
+		min-width: 320px;
+	}
+	#informacion h1, #tours h1{
+		font-size: 3rem;
+		color:black;
+		text-align: center;
+		margin-bottom: 50px;
+	}
+	#informacion{
+		padding: 70px 0px;
+	}
+	#vacaciones{
+		width: 90%;
+		margin: 0 auto;
+		margin-bottom: 70px;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-evenly;
+		align-items: center;
+		gap: 2rem;
+	}
+	#vacaciones img{
+		width: 50%;
+		flex-grow: 1;
+		min-width: 300px;
+		max-width: 750px;
+	}
+	#vacaciones figcaption{
+		width: 40%;
+		min-width: 300px;
+		font-size: 0.9rem;
+		vertical-align: top;
+		padding-top: 10px;
+		line-height: 1.5rem;
+		flex-grow: 1;
+	}
+	#vacaciones figcaption::first-letter{
+		font-size: 4rem;
+		float: left;
+		margin-top: 20px;
+	}
+	#exp{
+		width: 80%;
+		margin: 0px auto;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-evenly;
+		align-items: flex-start;
+		font-size: 0.9rem;
+		text-align: center;
+	}
+	#exp div{
+		padding: 10px;
+		flex-basis: 33%;
+		min-width: 320px;
+		flex-grow: 1;
+	}
+	#exp span{
+		color: rgb(204, 88, 46);
+		font-size: 4rem;
+	}
+	#exp p, #tours p{
+		display: block;
+		font-size: 1rem;
+		color: rgb(0, 0, 0);
+		padding-bottom: 20px;
+		line-height: 1.5rem;
+	}
+	#experiencias{
+		background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../img/imgn3.jpg) no-repeat fixed;
+		background-size: cover;
+		height: 500px;
+		margin: 20px o;
+	}
+
+	#contacto h1{
+		font-size: 4rem;
+		color: rgb(194, 29, 29);
+		text-align: center;
+		line-height: 500px;
+	}
+	#evidencias{
+		padding-top: 70px;
+		margin-bottom: 50px;
+	}
+
+	#evidencias h1{
+		color: black;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  background-color: #fff8dc;
+  padding: 0.5rem;
+  border-radius: 8px;
+
+	}
+
+	#evidencias p{
+		color: #333;
+  		font-size: 1.1rem;
+  		background-color: #fff8dc;
+  		border-radius: 10px;
+  		padding: 1.5rem;
+  		margin: 1rem 70px;
+  		box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  		text-align: justify;
+
+
+	}
+	#evidencias article{
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-evenly;
+		padding: 1%;
+		gap: 1rem;
+	}
+	#evidencias img{
+		width: 32%;
+		height: 320px;
+		max-width: 500px;
+		min-width: 300px;
+		flex-grow: 1;
+	}
+	footer{
+		height: 250px;
+		color: darkblue;
+		font-size: 1rem;
+		display: flex;
+		flex-direction: column;
+		background-color: lightpink;
+	}
+	footer>div{
+		height: 210px;
+		display: flex;
+		justify-content: space-evenly;
+		padding: 20px;
+	}
+	#redes{
+		display: flex;
+		flex-direction: column;
+		justify-content: space-evenly;
+		align-items: center;
+		width: 20%;
+	}
+	#redes a{
+		font-size: 1.6rem;
+		font-family: serif bold;
+	}
+	#opciones{
+		display: flex;
+		flex-flow: column wrap;
+		align-items: center;
+		width: 40%;
+	}
+	#opciones a{
+		height: 40px;
+		justify-content: center;
+		align-items: center;
+		width: 30%;
+	}
+
+#contacto {
+  padding: 40px 20px;
+  background-color: #fff;
+}
+
+#contacto h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+#contacto p {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  gap: 1rem;
+}
+
+#contacto label {
+  font-weight: bold;
+  color: #333;
+}
+
+#contacto input,
+#contacto textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#contacto input::placeholder,
+#contacto textarea::placeholder {
+  color: #999;
+}
+
+#contacto button {
+  padding: 0.8rem;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+#contacto button:hover {
+  background-color: #e65c50;
+}
